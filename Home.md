@@ -19,6 +19,7 @@
 
 6. Make a pull request containing all these changes.
 
+    - Required reviewer: @cjwills
     - Do not proceed until this pull request is merged.
 
 7. Create a new tag.
