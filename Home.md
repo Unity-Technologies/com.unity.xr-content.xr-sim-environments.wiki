@@ -38,6 +38,8 @@
 
 12. Fill out and submit the release form.
 
+![release form](https://github.com/Unity-Technologies/com.unity.xr-content.xr-sim-environments/assets/98132438/787a854b-7ba5-49af-92df-e660adcfb479)
+
     - In the **Choose a tag** dropdown, select the tag you made in step 7.
     - Drag the tarball from step 10 to the **Attach binaries by dropping them here** box.
     - If this is a pre-release, uncheck **Set as the latest release** and check **Set as a pre-release**.
