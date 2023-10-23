@@ -1,7 +1,11 @@
+# Supported package versions
+
 | Branch | AR Foundation version |
 | :---   | :--- |
 | main   | 6.0 |
 | 1.0/release | 5.1 |
+
+# How to use this package
 
 1. Open the `Project` directory in Unity.
 
