@@ -44,5 +44,5 @@
     - If you are not releasing from `main`, uncheck **Set as the latest release**.
     - Click **Publish Release**.
 
-13. Make a pull request to AR Foundation to update the release version number used by XR Simulation. ([Example PR](https://github.cds.internal.unity3d.com/unity/arfoundation/pull/1169))
+13. Make a pull request to AR Foundation to update the release version used by XR Simulation. ([Example PR](https://github.cds.internal.unity3d.com/unity/arfoundation/pull/1169))
 
