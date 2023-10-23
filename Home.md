@@ -9,7 +9,7 @@
 
 1. Open the `Project` directory in Unity.
 
-2. Make your desired changes in `Assets/UnityXRContent`
+2. Make your desired changes in the `Assets/UnityXRContent` directory.
 
 3. Right click the `UnityXRContent` directory in the Project view, and select **Export Package**.
 
