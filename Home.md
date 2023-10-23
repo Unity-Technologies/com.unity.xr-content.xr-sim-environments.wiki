@@ -9,7 +9,7 @@
 
 1. Open the `Project` directory in Unity.
 
-2. If you are making changes related to unreleased changes in AR Foundation, add AR Foundation to the project [from disk](https://docs.unity3d.com/Manual/upm-ui-local.html).
+2. If you are making changes related to unreleased changes in AR Foundation, install AR Foundation [from disk](https://docs.unity3d.com/Manual/upm-ui-local.html).
 
 3. Make your desired changes in the `Assets/UnityXRContent` directory.
 
