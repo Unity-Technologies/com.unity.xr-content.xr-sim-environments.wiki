@@ -17,7 +17,9 @@
 
 5. Open `com.unity.xr-content.xr-sim-environments/package.json` and bump the version number.
 
-6. Make a pull request for your changes.
+6. Make a pull request containing all these changes.
+
+    - Do not proceed until this pull request is merged.
 
 7. Create a new tag.
 
